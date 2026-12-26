@@ -1,0 +1,7 @@
+name: ara4453
+version: 1.0.0
+description: ARA 4453 Guide Personal Library reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
